@@ -16,7 +16,7 @@ A professional-grade 1-Dimension Adaptive Testing prototype designed for GRE pre
 ## 🛠️ Tech Stack
 
 - **Backend**: Python 3.10+, FastAPI
-- **Database**: MongoDB (Atlas or Local)
+- **Database**: MongoDB Atlas
 - **AI Integration**: OpenRouter API (using Llama 3.3 70B)
 - **Authentication**: Clerk (JWT-based)
 - **Frontend**: Vanilla JavaScript, CSS Grid/Flexbox, Canvas API
@@ -28,7 +28,7 @@ A professional-grade 1-Dimension Adaptive Testing prototype designed for GRE pre
 
 ### 1. Prerequisites
 - Python 3.10 or higher installed
-- MongoDB installed locally or a MongoDB Atlas connection string
+- A MongoDB Atlas connection string
 - An OpenRouter API key (for study plan generation)
 - A Clerk account with API keys (for authentication)
 
